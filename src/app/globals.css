@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-raised: var(--raised);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-line: var(--line);
+  --font-display: var(--display);
+  --font-sans: var(--f-body), ui-sans-serif, system-ui, sans-serif;
+  --ease-out-strong: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+/* Each business category owns its palette, typeface and headline voice. */
+[data-identity="dental"] {
+  --bg: #f4f9f8; --raised: #ffffff; --ink: #10343a; --muted: #47666b;
+  --accent: #1f666b; --on-accent: #ffffff; --line: rgb(16 52 58 / 0.14);
+  --display: var(--f-spectral); --display-weight: 300; --display-track: -0.025em; --glow: #bfdfe9;
+}
+[data-identity="cosmetic"] {
+  --bg: #f5ecdd; --raised: #fbf6ec; --ink: #38291c; --muted: #6a5643;
+  --accent: #765719; --on-accent: #fff9ec; --line: rgb(56 41 28 / 0.16);
+  --display: var(--f-bodoni); --display-weight: 400; --display-track: -0.02em; --glow: #ecd6ae;
+}
+[data-identity="physio"] {
+  --bg: #0d2347; --raised: #15315e; --ink: #f4f8ff; --muted: #b5c6e2;
+  --accent: #6db1ff; --on-accent: #08182f; --line: rgb(244 248 255 / 0.16);
+  --display: var(--f-archivo); --display-weight: 700; --display-track: -0.03em; --glow: #1f5fb8;
+}
+[data-identity="law"] {
+  --bg: #0f1829; --raised: #1a2336; --ink: #f3ebd9; --muted: #bdb5a3;
+  --accent: #cf9f63; --on-accent: #0f1829; --line: rgb(243 235 217 / 0.15);
+  --display: var(--f-cormorant); --display-weight: 500; --display-track: -0.015em; --glow: #5c4427;
+}
+[data-identity="accounting"] {
+  --bg: #f3f5f9; --raised: #ffffff; --ink: #13254a; --muted: #4c5b78;
+  --accent: #2a5590; --on-accent: #ffffff; --line: rgb(19 37 74 / 0.14);
+  --display: var(--f-plex); --display-weight: 400; --display-track: -0.025em; --glow: #cbd6e6;
+}
+
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 6rem; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+body { margin: 0; font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+
+.identity { background: var(--bg); color: var(--ink); min-height: 100dvh; }
+
+.display {
+  font-family: var(--display);
+  font-weight: var(--display-weight);
+  letter-spacing: var(--display-track);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+[data-identity="physio"] .display { font-stretch: 112%; line-height: 0.98; }
+
+@media (max-width: 767px) { [data-identity="physio"] h1 { font-size: 7.5vw; } }
+
+.gutter { padding-inline: clamp(1rem, 4.5vw, 4.5rem); }
+.prose-width { max-width: 62ch; }
+
+.scene-glow {
+  background:
+    radial-gradient(52% 58% at 72% 44%, color-mix(in srgb, var(--glow) 62%, transparent), transparent 72%);
+}
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+.field {
+  width: 100%; min-height: 3.25rem; padding: 0.8rem 1rem; color: var(--ink);
+  background: var(--raised); border: 1px solid var(--line); border-radius: 0.875rem;
+  transition: border-color 160ms var(--ease-out-strong);
+}
+.field:focus { border-color: var(--accent); outline: 2px solid color-mix(in srgb, var(--accent) 28%, transparent); }
+
+.press { transition: transform 160ms var(--ease-out-strong), background-color 200ms ease, color 200ms ease, border-color 200ms ease; }
+.press:active { transform: scale(0.97); }
+
+/* The single orchestrated page-load moment. */
+.line-mask { display: block; overflow: hidden; padding-bottom: 0.08em; }
+.line-rise { display: block; animation: rise 1100ms var(--ease-drawer) both; animation-delay: calc(120ms + var(--i, 0) * 110ms); }
+.fade-late { animation: fade 900ms ease both; animation-delay: 720ms; }
+@keyframes rise { from { transform: translateY(108%); } to { transform: translateY(0); } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important; animation-delay: 0ms !important;
+    transition-duration: 1ms !important; scroll-behavior: auto !important;
+  }
+}
