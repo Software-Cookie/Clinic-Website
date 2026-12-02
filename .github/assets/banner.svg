@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Clinic Website: A premium multi-practice website with online booking" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+<title>Clinic Website: A premium multi-practice website with online booking</title>
+<style>
+  
+  .tb{transform-box:fill-box;transform-origin:center}
+  .beat{stroke-dasharray:120;stroke-dashoffset:120;animation:beat 3s ease-in-out infinite}
+      @keyframes beat{0%{stroke-dashoffset:120}45%,70%{stroke-dashoffset:0}100%{stroke-dashoffset:-120}}
+  .pop{animation:pop .9s cubic-bezier(.2,.9,.25,1.2) both;transform-box:fill-box;transform-origin:center}
+  .float{animation:float 6s ease-in-out 1s infinite}
+  .up{animation:up .8s cubic-bezier(.2,.8,.2,1) both}
+  .grow{animation:grow .9s cubic-bezier(.2,.8,.2,1) .55s both;transform-box:fill-box;transform-origin:left center}
+  .sheen{animation:sheen 7s ease-in-out 1.4s infinite}
+  .drift{animation:drift 12s ease-in-out infinite alternate}
+  .drift2{animation:drift 15s ease-in-out infinite alternate-reverse}
+  @keyframes pop{from{opacity:0;transform:scale(.55) rotate(-8deg)}to{opacity:1;transform:none}}
+  @keyframes float{50%{transform:translateY(-7px)}}
+  @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes sheen{0%{transform:skewX(-18deg) translateX(0)}45%,100%{transform:skewX(-18deg) translateX(2000px)}}
+  @keyframes drift{to{transform:translate(-60px,25px)}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+    <linearGradient id="bg-clinic" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a2226"/><stop offset="1" stop-color="#1f666b"/></linearGradient>
+    <linearGradient id="ac-clinic" x1="0" x2="1"><stop offset="0" stop-color="#7fd1c7"/><stop offset="1" stop-color="#bfdfe9"/></linearGradient>
+    <linearGradient id="sh-clinic" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <pattern id="dots-clinic" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" fill-opacity=".09"/></pattern>
+    <filter id="blur-clinic" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+    <filter id="shadow-clinic" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".35"/></filter>
+    <clipPath id="card-clinic"><rect width="1280" height="320" rx="28"/></clipPath><linearGradient id="t-clinic" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a7a80"/><stop offset="1" stop-color="#10343a"/></linearGradient></defs>
+
+    <g clip-path="url(#card-clinic)">
+      <rect width="1280" height="320" fill="url(#bg-clinic)"/>
+      <rect width="1280" height="320" fill="url(#dots-clinic)"/>
+      <g filter="url(#blur-clinic)">
+        <circle class="drift" cx="1110" cy="48" r="176" fill="#7fd1c7" fill-opacity=".38"/>
+        <circle class="drift2" cx="860" cy="336" r="144" fill="#bfdfe9" fill-opacity=".2"/>
+      </g>
+      <rect class="sheen" x="-420" y="-40" width="260" height="400" fill="url(#sh-clinic)" transform="skewX(-18)"/>
+    </g>
+    <rect x=".75" y=".75" width="1278.5" height="318.5" rx="27.5" fill="none" stroke="#fff" stroke-opacity="0.12" stroke-width="1.5"/>
+<g transform="translate(76 70)"><g class="pop"><g class="float" filter="url(#shadow-clinic)"><g transform="scale(1.8)"><rect width="100" height="100" rx="24" fill="url(#t-clinic)"/><rect x=".75" y=".75" width="98.5" height="98.5" rx="23.5" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="1.5"/>
+      <path d="M41 17h18a3 3 0 0 1 3 3v18h18a3 3 0 0 1 3 3v18a3 3 0 0 1-3 3H62v18a3 3 0 0 1-3 3H41a3 3 0 0 1-3-3V62H20a3 3 0 0 1-3-3V41a3 3 0 0 1 3-3h18V20a3 3 0 0 1 3-3z" fill="#f4f9f8"/>
+      <polyline class="beat" points="21,51 35,51 41,38 49,66 56,44 61,51 79,51" fill="none" stroke="#1f666b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></g></g></g></g>
+<text class="up" style="animation-delay:.25s" x="306" y="150" font-size="68" font-weight="800" fill="#fff" letter-spacing="-1">Clinic Website</text>
+<rect class="grow" x="309" y="168" width="110" height="6" rx="3" fill="url(#ac-clinic)"/>
+<text class="up" style="animation-delay:.6s" x="308" y="215" font-size="25" fill="#fff" fill-opacity=".8">A premium multi-practice website with online booking</text>
+<g class="up" style="animation-delay:0.95s">
+      <rect x="308" y="240" width="113" height="34" rx="17" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".2"/>
+      <circle cx="322.25" cy="257" r="3.3" fill="#7fd1c7"/>
+      <text x="329.75" y="262.4" font-size="15" font-weight="600" fill="#fff" fill-opacity=".9">Next.js 16</text></g><g class="up" style="animation-delay:1.07s">
+      <rect x="433" y="240" width="96" height="34" rx="17" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".2"/>
+      <circle cx="447.25" cy="257" r="3.3" fill="#bfdfe9"/>
+      <text x="454.75" y="262.4" font-size="15" font-weight="600" fill="#fff" fill-opacity=".9">Three.js</text></g><g class="up" style="animation-delay:1.19s">
+      <rect x="541" y="240" width="121" height="34" rx="17" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".2"/>
+      <circle cx="555.25" cy="257" r="3.3" fill="#7fd1c7"/>
+      <text x="562.75" y="262.4" font-size="15" font-weight="600" fill="#fff" fill-opacity=".9">Cal.com API</text></g><g class="up" style="animation-delay:1.31s">
+      <rect x="674" y="240" width="121" height="34" rx="17" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".2"/>
+      <circle cx="688.25" cy="257" r="3.3" fill="#bfdfe9"/>
+      <text x="695.75" y="262.4" font-size="15" font-weight="600" fill="#fff" fill-opacity=".9">Tailwind v4</text></g>
+</svg>
